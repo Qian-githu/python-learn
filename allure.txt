@@ -1,0 +1,28 @@
+"""
+allure-pytest生成测试报告
+1.安装allure-pytest
+pip install allure-pytest
+2.生成报告数据 .json
+pytest --alluredir=目录
+3.下载转换工具allure 下载2.2以上系列 注意兼容
+https://link.zhihu.com/?target=https%3A//github.com/allure-framework/allure2/releases
+解压allure,没有中文的目录
+把allure的bin目录,配置到系统变量中的path中
+D:\study\allure\allure-2.28.0\bin
+4.生成html报告 cmd输入
+allure generate 数据目录 -o 报告路径 --clean
+
+--clean表示先清空report文件夹中的测试报告信息，再生成新的测试报告。
+5.查看测试报告 cmd输入查看 Ctrl+c关闭
+allure open 报告路径
+
+公司的测试模版
+使用conftest.py
+钩子函数
+
+github:
+在路径下初始化仓库
+
+python+pytest+allure-pytest+yaml+jenkins+github
+
+"""
